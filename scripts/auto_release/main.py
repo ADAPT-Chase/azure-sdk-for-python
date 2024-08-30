@@ -14,6 +14,8 @@ from github import Github
 from datetime import datetime, timedelta
 import importlib
 
+import utils.transport
+import utils.session
 _LOG = logging.getLogger()
 
 

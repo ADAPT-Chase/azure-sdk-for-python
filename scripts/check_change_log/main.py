@@ -6,6 +6,8 @@ import time
 from pypi_tools.pypi import PyPIClient
 from pathlib import Path
 
+import utils.transport
+import utils.session
 error_packages_info = {}
 
 
